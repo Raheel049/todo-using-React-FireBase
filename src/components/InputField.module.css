@@ -1,0 +1,8 @@
+.InputField{
+    height: 40px;
+    width: 50%;
+    border: none;
+    background-color: lightblue;
+    border-radius: 10px;
+    font-size: 17px;
+}
