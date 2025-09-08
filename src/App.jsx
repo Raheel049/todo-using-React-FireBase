@@ -1,5 +1,5 @@
 import React from 'react'
-import Login from './pages/Login'
+import Login from './pages/login'
 import SignUp from './pages/SignUp'
 import { Route, Routes } from 'react-router-dom'
 import TodoAppWithFB from './pages/dashbord'
